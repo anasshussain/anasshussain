@@ -58,5 +58,5 @@
   &nbsp;&nbsp;|&nbsp;&nbsp;
   🌐 <a href="#">Anas Hussain</a>
   &nbsp;&nbsp;|&nbsp;&nbsp;
-  📱 +92-329-3005667
+  📱 +92-319-1305457
 </p>
