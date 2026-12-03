@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <base href="$FLUTTER_BASE_HREF">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Anas Hussain, Mobile Product Engineer. I turn early-stage ideas into dependable iOS and Android products.">
+  <meta property="og:title" content="Anas Hussain — Mobile Product Engineer">
+  <meta property="og:description" content="Product thinking, built into every app.">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#FAFAF9">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <title>Anas Hussain — Mobile Product Engineer</title>
+  <link rel="icon" href="data:,">
+  <style>
+    html, body { margin: 0; background: #FAFAF9; }
+    /* Shown while Flutter downloads; matches the in-app loader. */
+    #splash { position: fixed; inset: 0; display: grid; place-items: center;
+      background: #FAFAF9; color: #0B0B0C; z-index: 10; pointer-events: none;
+      font: 700 28px system-ui, sans-serif; }
+    #splash span { animation: pulse 1.4s ease-in-out infinite; }
+    @keyframes pulse { 50% { opacity: .3; } }
+  </style>
+</head>
+<body>
+  <div id="splash"><span>AH</span></div>
+  <noscript>Please enable JavaScript to view this site.</noscript>
+  <script>
+    window.removeSplash = function () {
+      var s = document.getElementById('splash');
+      if (s) s.remove();
+    };
+  </script>
+  <script src="flutter_bootstrap.js" async></script>
+</body>
+</html>

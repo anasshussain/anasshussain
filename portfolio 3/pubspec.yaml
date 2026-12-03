@@ -1,0 +1,48 @@
+name: portfolio
+description: Mobile product engineer portfolio (iOS & Android).
+publish_to: none
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.10.0
+
+# No third-party packages on purpose: smaller bundle, smaller attack surface.
+dependencies:
+  flutter:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
+    - assets/products/
+  fonts:
+    - family: Inter
+      fonts:
+        - asset: assets/fonts/Inter_400Regular.ttf
+        - asset: assets/fonts/Inter_500Medium.ttf
+          weight: 500
+        - asset: assets/fonts/Inter_600SemiBold.ttf
+          weight: 600
+        - asset: assets/fonts/Inter_700Bold.ttf
+          weight: 700
+    - family: Bricolage
+      fonts:
+        - asset: assets/fonts/BricolageGrotesque_300Light.ttf
+          weight: 300
+        - asset: assets/fonts/BricolageGrotesque_400Regular.ttf
+        - asset: assets/fonts/BricolageGrotesque_700Bold.ttf
+          weight: 700
+    - family: Barlow
+      fonts:
+        - asset: assets/fonts/BarlowCondensed_500Medium.ttf
+          weight: 500
+        - asset: assets/fonts/BarlowCondensed_700Bold.ttf
+          weight: 700
+    - family: Brands
+      fonts:
+        - asset: assets/fonts/fa-brands-400.ttf
